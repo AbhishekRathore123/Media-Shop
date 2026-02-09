@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+*{
+    font-family: 'Gill Sans', 'Trebuchet MS', sans-serif;
+}
+
+:root{
+    --c1: rgb(0, 0, 0);
+    --c2: rgb(34, 34, 34);
+    --c3: rgb(29, 205, 159);
+    --c4: rgb(7, 91, 69); 
+    --c5: rgb(25, 62, 52); 
+}
+
+#bottom{
+    background: linear-gradient(transparent, black);
+
+}
